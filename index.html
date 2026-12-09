@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2">
+  <meta name="description" content="A thoughtful feed of entry-level jobs for India's next generation of talent.">
+  <title>FirstStep — Jobs for your first step</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="FirstStep home"><span class="brand-mark">f.</span><span>firststep</span></a>
+    <a class="top-link" href="#jobs">Explore jobs <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1 id="hero-title">Start somewhere<br><span>that matters.</span></h1>
+        <p>Good work is out there. Find your first opportunity, from teams ready to help you grow.</p>
+        <a class="hero-cta" href="#jobs">Find your first role <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="sun"></div><div class="spark spark-a">✳</div><div class="spark spark-b">✦</div>
+        <div class="note-card"><span class="note-kicker">A LITTLE REMINDER</span><strong>You don't need<br>to have it all<br>figured out.</strong><span class="note-sign">just start&nbsp; ↗</span></div>
+        <span class="art-label">MADE FOR THE<br>BEGINNING</span>
+      </div>
+      <div class="hero-foot"><span>BUILT FOR YOUR FIRST MOVE</span><span>01 — 03</span></div>
+    </section>
+
+    <section class="jobs-section" id="jobs" aria-labelledby="jobs-title">
+      <div class="section-heading">
+        <div><div class="eyebrow section-eyebrow">THE FRESHER FEED</div><h2 id="jobs-title">A place to begin.</h2></div>
+        <p>Real openings for people at the<br class="desktop-only"> start of their journey.</p>
+      </div>
+      <div class="filter-bar">
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><span class="sr-only">Search roles or companies</span><input id="search" type="search" placeholder="Try “designer” or “analyst”" autocomplete="off"></label>
+        <label class="city-select"><span class="pin-icon" aria-hidden="true">⌖</span><span class="sr-only">Filter by city</span><select id="city"><option value="">All cities</option></select><span class="select-chevron" aria-hidden="true">⌄</span></label>
+      </div>
+      <div class="results-line"><p id="results-count" aria-live="polite">Finding your next step…</p><span class="sort-label">NEWEST FIRST <span aria-hidden="true">↘</span></span></div>
+      <div class="job-list" id="job-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><span class="empty-icon">⌕</span><h3>No roles found</h3><p>Try another search or clear your filters.</p><button id="clear-filters" type="button">Clear filters <span>↗</span></button></div>
+      <div class="feed-end"><span></span> THAT'S YOUR NEXT STEP <span></span></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">f.</span><span>firststep</span></a><span>Made for the beginning.</span><span class="footer-right">YOUR NEXT CHAPTER IS OUT THERE&nbsp; ↗</span></footer>
+</body>
+</html>
