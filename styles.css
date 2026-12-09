@@ -2,3 +2,14 @@
 @media(max-width:700px){.topbar{height:62px;padding:0 20px}.hero{min-height:570px;padding:62px 25px 55px}.hero h1{font-size:55px;letter-spacing:-3.5px;margin-top:25px}.hero-copy>p{max-width:300px;font-size:12px}.hero-art{right:-71px;top:259px;transform:scale(.71);transform-origin:top right;opacity:.84}.hero-foot{left:25px;right:25px}.jobs-section{padding:58px 19px 54px}.section-heading{align-items:flex-start;gap:15px}.section-heading h2{font-size:34px}.section-heading>p{font-size:9px;margin-top:18px}.desktop-only{display:none}.filter-bar{display:flex;flex-direction:column;gap:0;padding:5px 12px}.search-box{height:45px;padding:0 3px}.city-select{border-left:0;border-top:1px solid var(--line);height:43px;padding:0 3px}.select-chevron{right:4px}.job-card{grid-template-columns:40px minmax(0,1fr) 17px;gap:12px;padding:15px 2px}.company-mark{width:38px;height:38px;font-size:12px}.job-title{font-size:12px}.job-company{font-size:9px}.job-city{grid-column:2;grid-row:2;margin-top:-3px;font-size:9px}.job-meta{grid-column:2;grid-row:3;flex-direction:row;align-items:center;gap:8px;margin-top:7px}.experience{font-size:8px;padding:4px 7px}.posted{font-size:8px}.card-arrow{grid-column:3;grid-row:1/4}.results-line{padding:20px 0 10px}.sort-label{font-size:7px}.feed-end{font-size:7px}footer{padding:17px 20px;min-height:75px}.footer-right{display:none}}
 @media(min-width:701px) and (max-width:950px){.hero{padding-left:7vw}.hero-art{right:0;transform:scale(.84);transform-origin:top right}.hero-foot{left:7vw;right:7vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+.pagination{display:flex;align-items:center;justify-content:space-between;padding:22px 0 8px;border-bottom:1px solid var(--line)}
+.pagination[hidden]{display:none}
+.page-numbers{display:flex;align-items:center;gap:5px}
+.page-number,.page-step{height:33px;min-width:33px;border:1px solid transparent;border-radius:3px;background:transparent;color:#676b60;font:600 10px var(--sans);cursor:pointer}
+.page-number:hover,.page-step:not(:disabled):hover{background:#ecefe5;color:var(--ink)}
+.page-number.is-current{background:var(--ink);color:var(--green)}
+.page-step{padding:0 10px;border-color:var(--line)}
+.page-step span{font-size:9px}
+.page-step:disabled{color:#b7b9b1;cursor:default}
+.page-ellipsis{width:17px;text-align:center;color:#95988e;font-size:11px}
+@media(max-width:700px){.pagination{padding-top:17px}.page-numbers{gap:1px}.page-number{height:30px;min-width:29px;font-size:9px}.page-step{height:30px;min-width:31px;padding:0 7px}.page-step span{display:none}.page-ellipsis{width:13px}}
